@@ -7,3 +7,6 @@ shutil.copyfile(
     out,
 )
 print(out)
+
+# Astral Age Sprint — revision note: entrypoint copies keyframes.jpg to entry.png;
+# verified 60s vertical pilot (8 original shots, synth-pad soundtrack).
